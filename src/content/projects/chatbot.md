@@ -3,8 +3,7 @@ slug: chatbot
 title: Chatbot
 status: documentation-coming-soon
 description: >
-  A machine learning chatbot project exploring
-  conversational systems.
+  A chatbot developed in Python that leverages machine learning to generate appropriate responses based on given inputs.
 
 technologies:
   - Python
@@ -23,39 +22,32 @@ relatedJournal: []
 
 # What I Built
 
-A music player application built with React while exploring
-music playback, application data, PostgreSQL, and
-AI-assisted recommendation logic.
+A low powered chatbot that can take simple inputs and out put a responce based on it
 
 # Why I Built It
 
-I wanted to explore how a music application could combine
-a modern frontend with persistent data and recommendation
-logic.
+This was around the 2021 era where AI was in its early stage and not as widesprea or used. I took it upon myself to understand the building blocks of this software and what it takes to get it to a stage where it could be efficiently used. Even in its early stage a LLM chatbot was the the way most companies were testing it so that was the choice style to folow suite.
 
 # How It Works
-
-This section will document how the application works as the
-project develops.
+Using a stored data set dictionary the application aputs an out from the dictionary that matches the input or gives a responce.
 
 # Architecture
 
-Architecture documentation will go here.
+completely made in python. a tensorflow prototype was made noting tghe limitations I have.
 
 # Technical Decisions
 
-Technical decisions will be documented here.
+TSimplify the code and structure to output a a functional app as well as applying a gui. Other meathods of AI implimentation will have to be researched.
 
 # Challenges
 
-Challenges encountered during development will be documented
-here.
+time constraints, hardware constraints. If the device lacked a gpu it could take hours for a model with data under a couple hundered megabytes to compile.
 
 # What I Learned
 
-Lessons from building the application will be documented here.
+The building of models is much more intracate than the current easie of imported models would have you belive. Making models from scratch is a tedious process of trial and error
 
 # Future Improvements
 
-Future improvements will be documented here.
+The next stage will be to use a current AI model to make a local LLM. Metrics will be functionality speed and the ability to customize it or exstend its general use. 
 
