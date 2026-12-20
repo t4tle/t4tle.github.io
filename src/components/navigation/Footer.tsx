@@ -26,7 +26,7 @@ function Footer() {
           <ul>
             <li>
               <a
-                href="https://github.com/YOUR_USERNAME"
+                href="https://github.com/t4tle"
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -35,7 +35,7 @@ function Footer() {
             </li>
             <li>
               <a
-                href="https://www.linkedin.com/in/YOUR_USERNAME/"
+                href="https://www.linkedin.com/in/joseph-o-boye"
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -43,7 +43,7 @@ function Footer() {
               </a>
             </li>
             <li>
-              <a href="mailto:YOUR_EMAIL">
+              <a href="mailto:zcyberworldjoseph@gmail.com">
                 Email
               </a>
             </li>
@@ -54,7 +54,7 @@ function Footer() {
 
       <div className="footer-bottom">
         <p>
-          © {new Date().getFullYear()} Your Name. All rights reserved.
+          © {new Date().getFullYear()} Joseph Opeyemi Boye. All rights reserved.
         </p>
       </div>
     </footer>
