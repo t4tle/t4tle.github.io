@@ -11,6 +11,7 @@ import JournalCategory from "./pages/JournalCategory";
 import Lab from "./pages/Lab";
 import About from "./pages/About";
 import Resume from "./pages/Resume";
+import Footer from "./components/navigation/Footer";
 
 function App() {
   return (
@@ -38,6 +39,8 @@ function App() {
         <Route path="/about" element={<About />} />
         <Route path="/resume" element={<Resume />} />
       </Routes>
+
+      <Footer />
     </BrowserRouter>
   );
 }
