@@ -4,7 +4,7 @@ function About() {
       <p className="eyebrow">ABOUT</p>
       <h1>Joseph Boye</h1>
       <img
-            src="/images/digital-passport.jpg"
+            src="/images/businessprofilepic.png"
             alt="Joseph Boye"
             className="profile-image"
             />

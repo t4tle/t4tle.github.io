@@ -26,7 +26,7 @@ export default function Home() {
             Joseph Boye
           </h1>
           <img
-            src="/images/businessprofilepic.png"
+            src="/images/digital-passport.jpg"
             alt="Joseph Boye"
             className="profile-image"
             />
