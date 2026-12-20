@@ -37,6 +37,10 @@ export default function Home() {
             what I learn along the way.
           </p>
 
+          <p>
+            Please forgive and spellings mistakes , missing entries and errors.
+          </p>
+
           <div className="hero-actions">
             <Link
               to="/projects"
