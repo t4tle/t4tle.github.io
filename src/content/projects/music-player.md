@@ -8,12 +8,12 @@ description: >
   data management, and AI-assisted recommendation logic.
 
 technologies:
-  - React
-  - JavaScript
-  - HTML5
-  - CSS3
-  - PostgreSQL
-  - AI
+  -  React
+  -  JavaScript
+  -  HTML5
+  -  CSS3
+  -  PostgreSQL
+  -  AI
 
 github: https://github.com/t4tle/musicmaker
 demo: https://music-maker-nine.vercel.app/

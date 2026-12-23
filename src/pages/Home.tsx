@@ -38,7 +38,7 @@ export default function Home() {
           </p>
 
           <p>
-            Please forgive and spellings mistakes , missing entries and errors.
+            Please forgive any spellings mistakes , missing entries and errors.
           </p>
 
           <div className="hero-actions">

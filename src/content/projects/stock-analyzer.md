@@ -7,9 +7,9 @@ description: >
   Stock analysis application using financial data from Yahoo Finance.
 
 technologies:
-  - Python
-  - yfinance
-  - Data Analysis
+  -  Python
+  -  yfinance
+  -  Data Analysis
 
 github: https://github.com/t4tle/StockScanner
 demo: 

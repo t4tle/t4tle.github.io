@@ -7,9 +7,9 @@ description: >
   COVID data organized using SQL and visualized with Matplotlib.
 
 technologies:
-  - SQL
-  - Python
-  - Matplotlib
+  -  SQL
+  -  Python
+  -  Matplotlib
 
 github: https://github.com/t4tle/CovidData
 demo: 

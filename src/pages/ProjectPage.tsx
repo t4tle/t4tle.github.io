@@ -68,7 +68,7 @@ export default function ProjectPage() {
                 className="tag"
                 key={technology}
               >
-                {technology}
+               {technology} <p> </p> 
               </span>
             )
           )}

@@ -6,8 +6,8 @@ description: >
   A chatbot developed in Python that leverages machine learning to generate appropriate responses based on given inputs.
 
 technologies:
-  - Python
-  - Machine Learning
+  -  Python
+  -  Machine Learning
 
 github: https://github.com/t4tle/chatbot-model/tree/main
 

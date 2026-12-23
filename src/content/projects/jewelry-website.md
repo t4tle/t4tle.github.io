@@ -7,9 +7,9 @@ description: >
   A React-based browsing experience for a jewelry store.
 
 technologies:
-  - React
-  - JavaScript
-  - CSS
+  -  React
+  -  JavaScript
+  -  CSS
 
 github: https://github.com/t4tle/james-jewelry/tree/master
 demo: https://james-jewelry.vercel.app/
